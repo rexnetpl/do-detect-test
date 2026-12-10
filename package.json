@@ -1,0 +1,1 @@
+{"name":"bbp-b130","version":"1.0.0","scripts":{"start":"node bbp-b130-start-marker.js","build":"echo bbp-b130-build-marker"}}
