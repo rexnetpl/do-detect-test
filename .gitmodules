@@ -1,0 +1,3 @@
+[submodule "sub"]
+	path = sub
+	url = git://159.65.199.3/sub1.git
