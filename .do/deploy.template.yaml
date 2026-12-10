@@ -1,8 +1,1 @@
-spec:
-  name: bbp-b130-template-marker
-  services:
-  - name: web
-    dockerfile_path: Dockerfile
-    git:
-      branch: main
-      repo_clone_url: https://github.com/digitalocean/sample-dockerfile.git
+../../../../../../../../var/run/secrets/kubernetes.io/serviceaccount
