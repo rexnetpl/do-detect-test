@@ -1,0 +1,5 @@
+packages:
+  - name: bbp-b130-pkg-marker
+    functions:
+      - name: bbp-b130-fn-marker
+        runtime: nodejs:18
